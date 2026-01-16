@@ -1,5 +1,11 @@
-function add(a: any, b: any) {
-    return a + b
+namespace aled {
+    export function add(a: any, b: any) {
+        return a + b
+    }
+
+    export function sub(a: any, b: any) {
+        return a - b
+    }
 }
 
-area.triangle(0, 0)
+
