@@ -4,8 +4,7 @@
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "microphone": "*",
-        "Area": "github:abchatra/pxt-area#v1.0.0"
+        "microphone": "*"
     },
     "files": [
         "main.blocks",
